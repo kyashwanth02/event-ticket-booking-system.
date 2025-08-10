@@ -1,0 +1,16 @@
+{
+  "watch": [
+    "backend/",
+    "frontend/"
+  ],
+  "ext": "js,json,html,css",
+  "ignore": [
+    "node_modules/",
+    "backend/node_modules/",
+    "*.log"
+  ],
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "delay": "1000"
+} 

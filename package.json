@@ -1,0 +1,40 @@
+{
+  "name": "eventra",
+  "version": "1.0.0",
+  "description": "Eventra - Professional Event Ticket Booking System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "install-deps": "npm install && cd backend && npm install",
+    "seed": "cd backend && npm run seed",
+    "build": "echo 'Frontend is static HTML/CSS/JS - no build required'",
+    "test": "echo 'Tests not implemented yet'",
+    "lint": "echo 'Linting not configured yet'",
+    "clean": "rm -rf node_modules backend/node_modules",
+    "heroku-postbuild": "npm run build"
+  },
+  "keywords": [
+    "event",
+    "booking",
+    "tickets",
+    "nodejs",
+    "express",
+    "mongodb",
+    "fullstack"
+  ],
+  "author": "Eventra Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/eventra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/eventra/issues"
+  },
+  "homepage": "https://github.com/yourusername/eventra#readme"
+} 
